@@ -6105,3 +6105,103 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-11-28,TR2,Muğlaspor,Mardin 1969,2,0:1,"Unter 3,5 Tore",0.7378,3:0,0,0,1,0.342
 2026-11-28,TR2,Sivasspor,Bodrumspor,1,1:0,"Unter 3,5 Tore",0.7267,0:4,0,0,0,0.281
 2026-11-28,TR2,Vanspor FK,Bursaspor,2,0:2,"Über 1,5 Tore",0.7719,1:1,0,0,1,0.211
+2026-11-29,AT1,Ried,Hartberg,1,2:1,Ried o. Remis,0.6762,0:0,0,0,1,0.142
+2026-11-29,AT1,Salzburg,LASK,1,2:1,"Über 1,5 Tore",0.8379,1:1,0,0,1,0.143
+2026-11-29,AT1,Sturm Graz,Tirol,1,2:1,"Über 1,5 Tore",0.8109,1:2,0,0,1,0.514
+2026-11-29,AT2,WSPG Wels,Floridsdorfer AC,2,0:1,"Unter 3,5 Tore",0.711,0:2,1,0,1,0.22
+2026-11-29,BE1,Antwerp,Anderlecht,2,1:2,Remis o. Anderlecht,0.7563,0:1,1,0,1,0.148
+2026-11-29,BE1,St Truiden,Genk,1,2:1,"Über 1,5 Tore",0.8207,3:3,0,0,1,0.137
+2026-11-29,BE1,St. Gilloise,Gent,1,2:0,"Über 1,5 Tore",0.761,3:1,1,0,1,0.063
+2026-11-29,BE1,Standard,Club Brugge,2,1:2,"Über 1,5 Tore",0.8428,3:1,0,0,1,0.556
+2026-11-29,BL1,Dortmund,Leverkusen,1,2:1,"Über 1,5 Tore",0.8313,1:2,0,0,1,0.365
+2026-11-29,BL1,Freiburg,RB Leipzig,2,1:2,"Über 1,5 Tore",0.8296,2:2,0,0,1,0.138
+2026-11-29,BL1,Hoffenheim,Augsburg,1,2:1,"Über 2,5 Tore",0.7498,0:4,0,0,1,0.428
+2026-11-29,BL2,Braunschweig,Wolfsburg,2,1:2,"Über 1,5 Tore",0.8413,1:1,0,0,1,0.179
+2026-11-29,BL2,Greuther Furth,Bielefeld,2,1:2,"Unter 3,5 Tore",0.6724,0:0,0,0,1,0.133
+2026-11-29,BL2,Magdeburg,Cottbus,1,2:1,"Über 1,5 Tore",0.8509,2:1,1,1,1,0.056
+2026-11-29,BL3,Ingolstadt,Regensburg,1,2:1,"Über 1,5 Tore",0.812,1:1,0,0,1,0.149
+2026-11-29,BL3,Viktoria Köln,Fortuna Köln,1,2:0,"Über 1,5 Tore",0.8,4:1,1,0,1,0.08
+2026-11-29,BL3,Wehen,SV Meppen,1,2:1,"Über 1,5 Tore",0.8139,1:1,0,0,1,0.188
+2026-11-29,CDF,Kellermann,Sochaux,2,0:2,Sieg Sochaux,0.7073,0:0,0,0,0,0.256
+2026-11-29,CDF,Nantes,Nueillaubiers,1,3:0,Sieg Nantes,0.8772,3:1,1,0,1,0.008
+2026-11-29,CH1,Luzern,Lugano,2,1:2,"Über 1,5 Tore",0.8389,2:2,0,0,1,0.14
+2026-11-29,CH1,Sion,Young Boys,1,2:1,"Über 1,5 Tore",0.8564,0:1,0,0,0,0.302
+2026-11-29,CH1,Thun,St. Gallen,2,1:2,"Über 1,5 Tore",0.8462,2:0,0,0,1,0.363
+2026-11-29,DK1,FC Copenhagen,Midtjylland,1,1:0,"Unter 3,5 Tore",0.6972,0:0,0,0,1,0.14
+2026-11-29,DK1,Lyngby,Viborg,2,1:2,"Über 1,5 Tore",0.8135,2:4,1,0,1,0.152
+2026-11-29,DK1,Randers FC,Horsens,1,2:1,"Unter 3,5 Tore",0.6678,1:0,1,0,1,0.185
+2026-11-29,DK1,Silkeborg,Aarhus,2,1:2,Remis o. Aarhus,0.7865,0:3,1,0,1,0.126
+2026-11-29,DK2,Hobro,Fredericia,2,0:2,"Über 1,5 Tore",0.826,0:5,1,0,1,0.058
+2026-11-29,EN1,Arsenal,Man City,1,2:1,Arsenal o. Remis,0.7381,2:2,0,0,1,0.151
+2026-11-29,EN1,Brighton,Newcastle,1,2:1,"Über 1,5 Tore",0.8074,0:1,0,0,0,0.538
+2026-11-29,EN1,Crystal Palace,Hull,1,2:1,Crystal Palace o. Remis,0.742,2:3,0,0,0,0.396
+2026-11-29,EN1,Everton,Liverpool,2,1:2,"Unter 3,5 Tore",0.6181,1:1,0,0,1,0.172
+2026-11-29,EN1,Fulham,Bournemouth,2,0:1,"Unter 3,5 Tore",0.6924,1:2,1,0,1,0.239
+2026-11-29,EN1,Sunderland,Tottenham,2,0:1,"Unter 3,5 Tore",0.7258,0:2,1,0,1,0.159
+2026-11-29,EN2,Swansea,Cardiff,1,2:1,"Über 1,5 Tore",0.8242,3:0,1,0,1,0.176
+2026-11-29,ES1,Celta,Villarreal,2,0:1,"Unter 3,5 Tore",0.678,1:2,1,0,1,0.262
+2026-11-29,ES1,La Coruna,Barcelona,2,0:2,Sieg Barcelona,0.7652,1:5,1,0,1,0.032
+2026-11-29,ES1,Sociedad,Sevilla,1,2:1,Sociedad o. Remis,0.7338,2:4,0,0,0,0.381
+2026-11-29,ES1,Valencia,Osasuna,1,1:0,"Unter 3,5 Tore",0.7806,1:1,0,0,1,0.136
+2026-11-29,ES2,Almeria,Sp Gijon,1,2:0,"Über 1,5 Tore",0.7747,1:0,1,0,0,0.09
+2026-11-29,ES2,Cadiz,Cordoba,2,1:2,Remis o. Cordoba,0.7074,1:3,1,0,1,0.196
+2026-11-29,ES2,Granada,Ceuta,1,1:0,"Unter 3,5 Tore",0.6603,3:1,1,0,0,0.098
+2026-11-29,ES2,Mallorca,Castellon,X,1:1,"Über 1,5 Tore",0.7417,0:0,1,0,0,0.129
+2026-11-29,FR1,Auxerre,Marseille,2,1:2,Remis o. Marseille,0.7671,0:2,1,0,1,0.142
+2026-11-29,FR1,Lyon,Monaco,1,1:0,"Unter 3,5 Tore",0.6728,1:3,0,0,0,0.333
+2026-11-29,FR1,Toulouse,Rennes,1,2:1,"Über 1,5 Tore",0.8061,3:2,1,0,1,0.211
+2026-11-29,GR1,AEK,PAOK,1,1:0,AEK o. Remis,0.8064,3:2,1,0,1,0.109
+2026-11-29,GR1,Aris,Olympiakos,2,0:1,Remis o. Olympiakos,0.8111,0:2,1,0,1,0.12
+2026-11-29,GR1,Atromitos,Panathinaikos,2,0:2,"Über 1,5 Tore",0.7537,0:4,1,0,1,0.061
+2026-11-29,GR1,OFI Crete,Levadeiakos,1,1:0,"Unter 3,5 Tore",0.7673,1:0,1,1,1,0.191
+2026-11-29,GR2,Anagennisi Karditsas,Olympiakos Piraeus II,1,1:0,Anagennisi Karditsas o. Remis,0.8089,0:0,0,0,1,0.163
+2026-11-29,GR2,Apollon Pontou,Panthrakikos,2,0:1,"Unter 3,5 Tore",0.7599,2:3,1,0,0,0.201
+2026-11-29,GR2,Ellas Syros,Larisa,2,0:1,"Unter 3,5 Tore",0.7491,3:0,0,0,1,0.351
+2026-11-29,GR2,Panionios,Nestos Chrisoupolis,1,2:0,"Über 1,5 Tore",0.7079,2:1,1,0,1,0.054
+2026-11-29,HR1,HNK Gorica,Dinamo Zagreb,2,0:2,"Über 1,5 Tore",0.8225,0:3,1,0,1,0.032
+2026-11-29,HR1,HNK Hajduk Split,Rudes,1,2:0,"Über 1,5 Tore",0.7988,4:1,1,0,1,0.038
+2026-11-29,HR2,Croatia Zmijavci,Jadran LP,X,1:1,"Über 1,5 Tore",0.7121,2:1,0,0,1,0.255
+2026-11-29,HR2,HNK Cibalia,Opatija,1,1:0,"Unter 3,5 Tore",0.7686,1:1,0,0,1,0.146
+2026-11-29,HR2,Karlovac 1919,Kustosija,X,1:1,"Über 1,5 Tore",0.7224,1:0,0,0,0,0.259
+2026-11-29,IT1,Como,Juventus,1,1:0,"Unter 3,5 Tore",0.7071,3:0,1,0,1,0.165
+2026-11-29,IT1,Roma,Monza,1,2:0,"Über 1,5 Tore",0.8636,4:0,1,0,1,0.029
+2026-11-29,IT1,Sassuolo,Napoli,2,1:2,"Unter 3,5 Tore",0.6237,0:0,0,0,1,0.183
+2026-11-29,IT1,Udinese,Fiorentina,2,0:1,"Unter 3,5 Tore",0.6737,1:0,0,0,1,0.35
+2026-11-29,IT2,Arezzo,Pisa,2,0:1,Remis o. Pisa,0.7887,1:0,0,0,0,0.459
+2026-11-29,IT2,Modena,Padova,1,2:0,"Über 1,5 Tore",0.7823,3:0,1,0,1,0.062
+2026-11-29,IT2,Sampdoria,Cremonese,X,1:1,"Über 1,5 Tore",0.7079,1:2,0,0,1,0.283
+2026-11-29,IT2,Sudtirol,Mantova,X,1:1,"Über 1,5 Tore",0.7472,0:2,0,0,1,0.254
+2026-11-29,NL1,Den Haag,Utrecht,2,1:2,"Über 1,5 Tore",0.8111,3:4,1,0,1,0.233
+2026-11-29,NL1,Feyenoord,Ajax,1,2:1,"Über 2,5 Tore",0.6759,1:1,0,0,0,0.15
+2026-11-29,NL1,For Sittard,Heerenveen,2,1:2,"Über 1,5 Tore",0.8166,1:2,1,1,1,0.15
+2026-11-29,NL1,Nijmegen,Twente,2,1:2,Remis o. Twente,0.7578,0:1,1,0,1,0.143
+2026-11-29,NL1,Zwolle,AZ Alkmaar,2,1:2,"Über 1,5 Tore",0.8435,1:1,0,0,1,0.206
+2026-11-29,NO1,Brann,Kristiansund,1,2:1,"Über 2,5 Tore",0.7173,2:0,1,0,0,0.108
+2026-11-29,NO1,Fredrikstad,Aalesund,1,2:1,"Über 1,5 Tore",0.835,4:3,1,0,1,0.17
+2026-11-29,NO1,Sandefjord,Tromso,2,1:2,"Über 1,5 Tore",0.815,2:2,0,0,1,0.143
+2026-11-29,NO1,Start,Sarpsborg 08,2,1:2,"Über 1,5 Tore",0.8308,2:1,0,0,1,0.29
+2026-11-29,NO1,Viking,Valerenga,1,2:1,"Über 2,5 Tore",0.7781,7:2,1,0,1,0.039
+2026-11-29,NO2,Stabaek,Odd,1,2:1,"Über 2,5 Tore",0.7179,2:1,1,1,1,0.145
+2026-11-29,PL1,Jagiellonia,Radomiak Radom,1,2:1,"Über 1,5 Tore",0.8292,2:1,1,1,1,0.127
+2026-11-29,PL1,Lech Poznan,Pogon Szczecin,1,2:1,"Über 1,5 Tore",0.8365,0:3,0,0,1,0.523
+2026-11-29,PL1,Legia,Wieczysta Krakow,1,2:1,"Über 1,5 Tore",0.8226,2:0,1,0,1,0.093
+2026-11-29,PL2,LKS Lodz,Lechia Gdansk,1,2:1,LKS Lodz o. Remis,0.7307,2:1,1,1,1,0.175
+2026-11-29,PL2,Puszcza,Stal Mielec,1,1:0,"Unter 3,5 Tore",0.7233,2:3,0,0,0,0.329
+2026-11-29,PT1,Gil Vicente,Estoril,1,1:0,Gil Vicente o. Remis,0.7917,4:1,1,0,1,0.126
+2026-11-29,PT1,Porto,Sp Lisbon,1,1:0,Porto o. Remis,0.7657,2:0,1,0,1,0.153
+2026-11-29,SC1,Hearts,Celtic,2,1:2,"Über 1,5 Tore",0.8228,3:1,0,0,1,0.395
+2026-11-29,SE1,Degerfors,Orgryte,1,2:1,Degerfors o. Remis,0.7362,0:2,0,0,0,0.391
+2026-11-29,SE1,Djurgarden,Hacken,1,2:1,"Über 1,5 Tore",0.8103,1:0,1,0,0,0.197
+2026-11-29,SE1,Elfsborg,GAIS,1,2:1,"Über 1,5 Tore",0.8179,1:1,0,0,1,0.162
+2026-11-29,SE1,Goteborg,Sirius,2,1:2,Remis o. Sirius,0.7394,0:1,1,0,1,0.155
+2026-11-29,SE1,Halmstad,Mjallby,1,1:0,"Unter 3,5 Tore",0.6911,2:1,1,0,1,0.105
+2026-11-29,SE1,Kalmar,AIK,1,2:1,"Über 1,5 Tore",0.808,5:0,1,0,1,0.162
+2026-11-29,SE1,Malmo FF,Brommapojkarna,1,2:1,"Über 1,5 Tore",0.8261,1:1,0,0,1,0.224
+2026-11-29,SE1,Vasteras SK,Hammarby,2,0:2,"Über 1,5 Tore",0.8408,1:0,0,0,0,0.672
+2026-11-29,TR1,Eyupspor,Buyuksehyr,2,0:2,"Über 1,5 Tore",0.8111,1:5,1,0,1,0.047
+2026-11-29,TR1,Fenerbahce,Erzurum BB,1,2:0,"Über 1,5 Tore",0.8155,3:0,1,0,1,0.024
+2026-11-29,TR1,Çorum FK,Kocaelispor,1,1:0,"Unter 3,5 Tore",0.725,0:1,0,0,1,0.381
+2026-11-29,TR2,Antalyaspor,Karagumruk,1,1:0,"Unter 3,5 Tore",0.7276,3:0,1,0,1,0.241
+2026-11-29,TR2,Boluspor,Esenler Erokspor,2,0:2,"Über 1,5 Tore",0.8117,0:2,1,1,1,0.048
+2026-11-29,TR2,Keçiörengücü,Kayserispor,2,1:2,Remis o. Kayserispor,0.7328,1:1,0,0,1,0.149
+2026-11-29,TR2,Pendikspor,Iğdır FK,2,0:1,"Unter 3,5 Tore",0.7185,3:0,0,0,1,0.315
