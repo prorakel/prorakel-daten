@@ -5,10 +5,10 @@ Jede Prognose der [Prorakel-Engine](https://prorakel.de/so-funktionierts?via=git
 danebenlagen. Täglich aktualisiert. Dieselben Zeilen stehen in der
 [Bilanz auf prorakel.de](https://prorakel.de/bilanz?via=github).
 
-**Stand 30.11.2026:** 6.206 ausgewertete Spiele aus 67 Wettbewerben,
-2026-06-11 bis 2026-11-29. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
-54,2 % der 6.206 Spiele (3.361), die Stärkste Ansage in
-75,5 % (4.688), das exakte Ergebnis in 11,0 % (680).
+**Stand 01.12.2026:** 6.220 ausgewertete Spiele aus 67 Wettbewerben,
+2026-06-11 bis 2026-11-30. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
+54,1 % der 6.220 Spiele (3.368), die Stärkste Ansage in
+75,6 % (4.701), das exakte Ergebnis in 11,0 % (683).
 
 ## Datei
 
@@ -38,37 +38,37 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Conference League | 278 | 59,7 % |
 | Championship | 216 | 47,7 % |
 | League One | 191 | 45,5 % |
-| La Liga 2 | 171 | 51,5 % |
+| La Liga 2 | 172 | 51,2 % |
 | 1. Lig | 160 | 46,2 % |
 | Europa League | 158 | 55,7 % |
 | Nations League | 156 | 64,1 % |
 | Champions League | 152 | 64,5 % |
 | 3. Liga | 150 | 49,3 % |
-| I Liga | 143 | 42,0 % |
+| I Liga | 144 | 42,4 % |
 | Allsvenskan | 143 | 49,7 % |
-| Ekstraklasa | 141 | 47,5 % |
-| Serie B | 139 | 44,6 % |
-| La Liga | 138 | 57,2 % |
+| Ekstraklasa | 142 | 47,2 % |
+| Serie B | 140 | 44,3 % |
+| La Liga | 139 | 56,8 % |
 | Superettan | 132 | 48,5 % |
-| Serie A | 128 | 62,5 % |
+| Serie A | 130 | 63,1 % |
 | Eredivisie | 126 | 50,8 % |
 | Premier League | 120 | 48,3 % |
 | 1. Division | 119 | 58,8 % |
 | Jupiler Pro League | 117 | 61,5 % |
 | 2. Bundesliga | 117 | 51,3 % |
 | Ligue 2 | 117 | 47,0 % |
-| Süper Lig | 115 | 55,7 % |
+| Süper Lig | 117 | 55,6 % |
 | Saudi Pro League | 114 | 57,0 % |
 | First NL | 111 | 36,0 % |
 | Ligue 1 | 108 | 53,7 % |
+| Liga Portugal | 106 | 53,8 % |
 | 2. Liga | 105 | 58,1 % |
-| Liga Portugal | 104 | 53,8 % |
+| Super League 2 | 104 | 51,9 % |
 | WM 2026 | 104 | 62,5 % |
-| Super League 2 | 103 | 51,5 % |
-| Eliteserien | 101 | 51,5 % |
+| Eliteserien | 102 | 52,0 % |
 | Bundesliga | 99 | 54,5 % |
 | DBU Pokalen | 96 | 53,1 % |
-| Superliga | 95 | 54,7 % |
+| Superliga | 96 | 54,2 % |
 | 1. Division | 95 | 43,2 % |
 | Super League | 90 | 50,0 % |
 | Bundesliga | 84 | 59,5 % |
@@ -102,7 +102,7 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | FAI Cup | 15 | 66,7 % |
 | DFL-Supercup | 1 | 100,0 % |
 | Suomen Cup | 1 | 100,0 % |
-| **Gesamt** | **6.206** | **54,2 %** |
+| **Gesamt** | **6.220** | **54,1 %** |
 
 Kleine Stichproben schwanken stark — ein Wettbewerb mit wenigen Spielen sagt
 wenig über die Engine.
@@ -111,12 +111,12 @@ wenig über die Engine.
 
 Die Nutzung ist frei, Bedingung ist die Quellenangabe. So passt sie:
 
-> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 30.11.2026
+> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 01.12.2026
 
 Ein Satz zum Übernehmen — Stichprobe und Stand stehen schon drin:
 
 > Laut dem Prognose-Archiv von Prorakel traf die vor dem Anpfiff festgelegte
-> Tendenz in 54,2 % von 6.206 Spielen aus 67 Wettbewerben (Stand 30.11.2026).
+> Tendenz in 54,1 % von 6.220 Spielen aus 67 Wettbewerben (Stand 01.12.2026).
 
 Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 (rechte Spalte, aus `CITATION.cff`) die Angabe als APA und BibTeX.
@@ -125,8 +125,8 @@ Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 
 Every pre-match forecast of the Prorakel engine (Elo ratings for team strength,
 Poisson for goals), fixed before kick-off and evaluated after the final
-whistle — including the misses. 6.206 matches from 67 competitions,
-2026-06-11 to 2026-11-29, updated daily. Column names are German: `datum` date ·
+whistle — including the misses. 6.220 matches from 67 competitions,
+2026-06-11 to 2026-11-30, updated daily. Column names are German: `datum` date ·
 `wettbewerb` competition · `heim`/`gast` home/away · `tendenz` 1/X/2 call ·
 `ergebnis_prognose` most likely score · `staerkste_ansage` the statement with
 the highest probability, `staerkste_ansage_wahrscheinlichkeit` its pre-match
