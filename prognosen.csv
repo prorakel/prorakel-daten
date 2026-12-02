@@ -6219,3 +6219,48 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-11-30,PT1,Casa Pia,Sp Braga,2,0:1,"Unter 3,5 Tore",0.7221,1:1,0,0,1,0.225
 2026-11-30,TR1,Besiktas,Galatasaray,1,2:1,"Unter 3,5 Tore",0.6239,1:1,0,0,1,0.139
 2026-11-30,TR1,Goztep,Trabzonspor,2,1:2,Remis o. Trabzonspor,0.7279,0:1,1,0,1,0.176
+2026-12-01,COPA,Albacete,Las Palmas,1,2:1,Albacete o. Remis,0.7185,2:1,1,1,1,0.199
+2026-12-01,COPA,Antequera,Levante,2,0:1,Remis o. Levante,0.816,2:0,0,0,0,0.501
+2026-12-01,COPA,Cartagena,Elche,2,1:2,Remis o. Elche,0.7863,3:3,0,0,1,0.166
+2026-12-01,COPA,Europa Fc,Vallecano,2,0:2,Sieg Vallecano,0.6179,4:4,0,0,0,0.205
+2026-12-01,COPA,Extremadura 1924,Betis,2,0:2,Sieg Betis,0.746,1:3,1,0,1,0.037
+2026-12-01,COPA,Gimnástica Torrelavega,Alaves,2,0:2,Sieg Alaves,0.7035,0:2,1,1,1,0.048
+2026-12-01,COPA,Huesca,Girona,2,0:1,Remis o. Girona,0.7719,2:3,1,0,1,0.15
+2026-12-01,COPA,Numancia,Ath Bilbao,2,0:2,Nicht beide treffen,0.5558,0:2,1,1,1,0.053
+2026-12-01,COPA,Ponferradina,Andorra,X,1:1,Ponferradina o. Remis,0.6689,0:0,1,0,1,0.113
+2026-12-01,COPA,Reddis,Santander,2,0:2,Sieg Santander,0.65,3:1,0,0,0,0.563
+2026-12-01,COPP,Inter,Genoa,1,2:0,Nicht beide treffen,0.5696,1:0,1,0,1,0.024
+2026-12-01,DBU,Nykobing FC,Brondby,2,0:2,Sieg Brondby,0.7134,1:6,1,0,1,0.047
+2026-12-01,DFB,Bayern Munich,Hertha,1,2:0,Sieg Bayern Munich,0.708,6:1,1,0,1,0.051
+2026-12-01,DFB,Holstein Kiel,FC Koln,2,1:2,Remis o. FC Koln,0.7847,5:2,0,0,0,0.457
+2026-12-01,DFB,M'gladbach,Darmstadt,1,2:0,Sieg M'gladbach,0.6287,1:2,0,0,0,0.551
+2026-12-01,DFB,Stuttgart,Dresden,1,2:0,Sieg Stuttgart,0.7519,2:1,1,0,1,0.036
+2026-12-01,EN1,Coventry,Ipswich,1,2:1,"Unter 3,5 Tore",0.6659,2:0,1,0,1,0.238
+2026-12-01,EN3,Barnsley,Wycombe,2,1:2,"Über 1,5 Tore",0.8213,2:2,0,0,1,0.148
+2026-12-01,EN3,Blackpool,Luton,2,1:2,"Über 1,5 Tore",0.8231,0:2,1,0,1,0.093
+2026-12-01,EN3,Bradford,Milton Keynes Dons,1,1:0,"Unter 3,5 Tore",0.6903,1:1,0,0,1,0.145
+2026-12-01,EN3,Burton,Wigan,2,0:1,"Unter 3,5 Tore",0.6984,1:1,0,0,1,0.138
+2026-12-01,EN3,Cambridge,Leicester,2,1:2,Remis o. Leicester,0.7619,3:0,0,0,0,0.426
+2026-12-01,EN3,Huddersfield,Stevenage,1,1:0,"Unter 3,5 Tore",0.7376,1:0,1,1,1,0.067
+2026-12-01,EN3,Leyton Orient,Peterboro,1,2:1,Leyton Orient o. Remis,0.7195,2:1,1,1,1,0.178
+2026-12-01,EN3,Mansfield,Stockport,2,1:2,Remis o. Stockport,0.7828,0:2,1,0,1,0.127
+2026-12-01,EN3,Notts County,AFC Wimbledon,1,1:0,Notts County o. Remis,0.8076,1:1,0,0,1,0.172
+2026-12-01,EN3,Oxford,Sheffield Weds,1,2:1,"Unter 3,5 Tore",0.645,2:1,1,1,1,0.207
+2026-12-01,EN3,Plymouth,Bromley,1,2:0,"Über 1,5 Tore",0.8023,2:2,0,0,1,0.241
+2026-12-01,EN3,Reading,Doncaster,1,2:0,"Über 1,5 Tore",0.819,1:2,0,0,1,0.588
+2026-12-01,KNVB,Almere City,Vvsb,1,3:0,Sieg Almere City,0.8694,3:0,1,1,1,0.011
+2026-12-01,KNVB,Go Ahead Eagles,FC OSS,1,3:0,Sieg Go Ahead Eagles,0.8172,3:0,1,1,1,0.019
+2026-12-01,KNVB,NAC Breda,SC Genemuiden,1,2:0,Nicht beide treffen,0.5722,5:1,1,0,0,0.018
+2026-12-01,KNVB,Waalwijk,Cambuur,2,1:2,Remis o. Cambuur,0.6935,1:2,1,1,1,0.202
+2026-12-01,KNVB,Willem II,Excelsior,2,1:2,Remis o. Excelsior,0.7381,1:1,0,0,1,0.144
+2026-12-01,SC2,Dunfermline,Arbroath,1,2:0,"Über 1,5 Tore",0.7554,1:0,1,0,0,0.066
+2026-12-01,SUI,Brühl,FC Aarau,2,1:2,Remis o. FC Aarau,0.7834,1:0,0,0,0,0.466
+2026-12-01,SUI,Lausanne,Grasshoppers,1,2:1,Lausanne o. Remis,0.7376,5:1,1,0,1,0.173
+2026-12-01,TRC,Balıkesirspor,Istanbulspor,2,1:2,Remis o. Istanbulspor,0.6485,3:1,0,0,0,0.288
+2026-12-01,TRC,Bandırmaspor,Ankaraspor,1,2:0,Sieg Bandırmaspor,0.6383,2:0,1,1,1,0.077
+2026-12-01,TRC,Gaziantep,Aliağa FAŞ,1,2:0,Sieg Gaziantep,0.7792,6:0,1,0,1,0.028
+2026-12-01,TRC,Isparta 32 Spor,Alanyaspor,2,0:2,Sieg Alanyaspor,0.6985,0:2,1,1,1,0.052
+2026-12-01,TRC,Karabük İdman Yurdu,Konyaspor,2,0:2,Sieg Konyaspor,0.634,0:2,1,1,1,0.082
+2026-12-01,TRC,Manisa F.K.,Sebat Gençlikspor,1,2:1,Manisa F.K. o. Remis,0.7719,1:2,0,0,0,0.456
+2026-12-01,TRC,Nilüfer Belediye,Rizespor,2,0:2,Sieg Rizespor,0.849,1:2,1,0,1,0.022
+2026-12-01,TRC,Şanlıurfaspor,Umraniyespor,2,1:2,Remis o. Umraniyespor,0.696,0:7,1,0,1,0.195
