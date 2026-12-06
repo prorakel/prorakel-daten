@@ -6397,3 +6397,135 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-12-04,SC2,Livingston,Raith Rvs,1,1:0,"Unter 3,5 Tore",0.7509,3:1,1,0,0,0.163
 2026-12-04,SC4,Dumbarton,Stranraer,2,1:2,"Über 1,5 Tore",0.7989,0:2,1,0,1,0.159
 2026-12-04,TR1,Galatasaray,Rizespor,1,2:0,"Über 1,5 Tore",0.8556,3:2,1,0,1,0.05
+2026-12-05,AT1,Hartberg,Grazer AK,1,2:1,"Über 1,5 Tore",0.7914,1:2,0,0,1,0.46
+2026-12-05,AT1,SK Rapid,LASK,1,2:1,"Über 1,5 Tore",0.8298,0:1,0,0,0,0.371
+2026-12-05,AT2,Austria Salzburg,Rapid Wien II,1,2:1,"Über 1,5 Tore",0.8218,0:2,0,0,1,0.486
+2026-12-05,AT2,FC BW Linz,Schwarz-Weiß Bregenz,1,2:0,"Über 1,5 Tore",0.7892,3:0,1,0,1,0.055
+2026-12-05,AT2,SV Kapfenberg,First Vienna,2,0:2,"Über 1,5 Tore",0.7921,1:3,1,0,1,0.074
+2026-12-05,AT2,Wacker Innsbruck,WSPG Wels,1,2:1,Wacker Innsbruck o. Remis,0.765,4:1,1,0,1,0.142
+2026-12-05,BEK,Beerschot VA,Genk,2,1:2,Remis o. Genk,0.7342,0:4,1,0,1,0.165
+2026-12-05,BEK,Charleroi,St Truiden,1,2:1,Charleroi o. Remis,0.709,2:1,1,1,1,0.201
+2026-12-05,BEK,RAAL La Louviere,Standard,2,0:1,Remis o. Standard,0.6955,1:1,0,0,1,0.136
+2026-12-05,BEK,Waregem,Cercle Brugge,1,2:1,Waregem o. Remis,0.6597,3:0,1,0,1,0.247
+2026-12-05,BL1,Augsburg,FC Koln,1,2:1,"Über 1,5 Tore",0.8438,2:0,1,0,1,0.171
+2026-12-05,BL1,Ein Frankfurt,Werder Bremen,1,2:1,"Über 1,5 Tore",0.844,2:1,1,1,1,0.182
+2026-12-05,BL1,Freiburg,Hoffenheim,1,2:1,"Über 1,5 Tore",0.8169,1:1,0,0,1,0.169
+2026-12-05,BL1,Leverkusen,M'gladbach,1,2:1,"Über 2,5 Tore",0.7161,3:1,1,0,1,0.048
+2026-12-05,BL1,RB Leipzig,Mainz,1,2:1,"Über 2,5 Tore",0.68,1:3,0,0,1,0.534
+2026-12-05,BL1,Union Berlin,Hamburg,1,2:1,"Unter 3,5 Tore",0.6967,1:2,0,0,1,0.298
+2026-12-05,BL2,Hannover,Hertha,2,1:2,"Über 1,5 Tore",0.8093,3:3,0,0,1,0.143
+2026-12-05,BL2,Kaiserslautern,Greuther Furth,1,2:1,Kaiserslautern o. Remis,0.7539,3:2,1,0,1,0.154
+2026-12-05,BL2,Karlsruhe,Holstein Kiel,2,1:2,"Unter 3,5 Tore",0.6478,0:1,1,0,1,0.246
+2026-12-05,BL2,Nurnberg,Bochum,1,2:1,"Über 1,5 Tore",0.7917,1:3,0,0,1,0.368
+2026-12-05,BL3,Fortuna Dusseldorf,Wehen,1,2:1,"Über 1,5 Tore",0.7969,0:0,0,0,0,0.143
+2026-12-05,BL3,Fortuna Köln,Hansa Rostock,2,1:2,Remis o. Hansa Rostock,0.74,1:2,1,1,1,0.171
+2026-12-05,BL3,SV Meppen,Rot-Weiß Essen,2,1:2,"Über 1,5 Tore",0.8226,0:1,1,0,0,0.133
+2026-12-05,BL3,Stuttgart II,SG Sonnenhof Grossaspach,1,2:1,"Über 1,5 Tore",0.8404,0:4,0,0,1,0.317
+2026-12-05,BL3,Verl,Ingolstadt,1,2:1,"Über 1,5 Tore",0.8392,2:1,1,1,1,0.25
+2026-12-05,BL3,Wurzburger Kickers,Viktoria Köln,2,1:2,"Über 1,5 Tore",0.8417,1:4,1,0,1,0.098
+2026-12-05,CH1,Thun,Luzern,1,2:1,"Über 2,5 Tore",0.6902,3:3,0,0,1,0.145
+2026-12-05,CH1,Vaduz,Young Boys,2,1:2,"Über 2,5 Tore",0.7358,0:1,1,0,0,0.079
+2026-12-05,CH1,Zurich,Lugano,2,1:2,"Über 1,5 Tore",0.828,1:1,0,0,1,0.159
+2026-12-05,CH2,FC Aarau,Yverdon Sport,2,1:2,"Über 1,5 Tore",0.8013,0:1,1,0,0,0.248
+2026-12-05,CH2,Stade Lausanne-Ouchy,FC Winterthur,1,2:1,"Über 1,5 Tore",0.8015,0:2,0,0,1,0.358
+2026-12-05,DK1,Aarhus,Randers FC,1,2:0,"Über 1,5 Tore",0.8104,2:2,0,0,1,0.218
+2026-12-05,DK2,Hillerød,HB Koge,2,1:2,"Unter 3,5 Tore",0.6743,0:0,0,0,1,0.136
+2026-12-05,DK2,Vendsyssel FF,Aalborg,2,1:2,"Unter 3,5 Tore",0.6506,1:3,1,0,0,0.203
+2026-12-05,EN1,Aston Villa,Crystal Palace,1,2:1,"Unter 3,5 Tore",0.6272,3:3,0,0,0,0.186
+2026-12-05,EN1,Bournemouth,Hull,1,2:0,"Über 1,5 Tore",0.7922,0:2,0,0,1,0.624
+2026-12-05,EN1,Brentford,Man City,2,1:2,"Über 1,5 Tore",0.809,1:1,0,0,1,0.146
+2026-12-05,EN1,Chelsea,Liverpool,2,1:2,"Über 1,5 Tore",0.8257,3:0,0,0,1,0.378
+2026-12-05,EN1,Leeds,Ipswich,1,2:0,"Über 1,5 Tore",0.783,2:1,1,0,1,0.067
+2026-12-05,EN1,Man United,Coventry,1,2:1,"Über 1,5 Tore",0.828,3:1,1,0,1,0.089
+2026-12-05,EN1,Nott'm Forest,Brighton,2,0:1,"Unter 3,5 Tore",0.7142,0:0,0,0,1,0.132
+2026-12-05,EN2,Bolton,Blackburn,1,2:1,"Unter 3,5 Tore",0.67,3:1,1,0,0,0.23
+2026-12-05,EN2,Bristol City,Swansea,2,0:1,"Unter 3,5 Tore",0.6958,2:4,1,0,0,0.246
+2026-12-05,EN2,Cardiff,Lincoln,1,2:1,"Über 1,5 Tore",0.8234,3:2,1,0,1,0.13
+2026-12-05,EN2,Charlton,Birmingham,2,0:1,Remis o. Birmingham,0.7615,2:1,0,0,0,0.416
+2026-12-05,EN2,Middlesbrough,Derby,1,2:0,"Über 1,5 Tore",0.8441,1:1,0,0,1,0.297
+2026-12-05,EN2,Norwich,Wrexham,1,1:0,Norwich o. Remis,0.7846,1:1,0,0,1,0.169
+2026-12-05,EN2,Portsmouth,West Brom,2,0:1,"Unter 3,5 Tore",0.7478,0:2,1,0,1,0.184
+2026-12-05,EN2,Stoke,QPR,X,1:1,"Über 1,5 Tore",0.7044,1:0,0,0,0,0.246
+2026-12-05,EN2,Watford,Millwall,2,0:1,"Unter 3,5 Tore",0.7057,1:2,1,0,1,0.226
+2026-12-05,EN2,Wolves,Southampton,1,1:0,Wolves o. Remis,0.7728,4:1,1,0,1,0.128
+2026-12-05,EN3,Peterboro,Oxford,2,1:2,"Unter 3,5 Tore",0.6337,1:1,0,0,1,0.143
+2026-12-05,ES1,Barcelona,Celta,1,2:0,Sieg Barcelona,0.8108,4:1,1,0,1,0.02
+2026-12-05,ES1,Santander,La Coruna,1,2:1,Santander o. Remis,0.6832,1:2,0,0,0,0.323
+2026-12-05,ES1,Vallecano,Levante,1,1:0,Vallecano o. Remis,0.7828,2:1,1,0,1,0.132
+2026-12-05,ES1,Villarreal,Sociedad,1,2:1,"Über 1,5 Tore",0.8457,3:1,1,0,1,0.159
+2026-12-05,ES2,Andorra,Oviedo,1,1:0,"Unter 3,5 Tore",0.6995,1:0,1,1,1,0.187
+2026-12-05,ES2,Sabadell,Eibar,X,1:1,"Über 1,5 Tore",0.6718,0:0,1,0,0,0.122
+2026-12-05,ES2,Sociedad B,Leganes,1,1:0,"Unter 3,5 Tore",0.6829,2:0,1,0,1,0.233
+2026-12-05,ES2,Tenerife,Eldense,1,1:0,"Unter 3,5 Tore",0.7892,1:1,0,0,1,0.135
+2026-12-05,FA,Chesterfield,Cheltenham,1,2:1,Sieg Chesterfield,0.5691,3:1,1,0,1,0.114
+2026-12-05,FA,Colchester,Mansfield,2,1:2,Remis o. Mansfield,0.7706,0:1,1,0,1,0.135
+2026-12-05,FA,Dover,Leicester,2,0:2,Sieg Leicester,0.7885,0:5,1,0,1,0.025
+2026-12-05,FA,Exeter,Stevenage,2,0:1,Remis o. Stevenage,0.6831,3:1,0,0,0,0.316
+2026-12-05,FA,Port Vale,Leyton Orient,1,2:1,Port Vale o. Remis,0.651,2:2,0,0,1,0.134
+2026-12-05,FA,Reading,Stockport,2,1:2,Remis o. Stockport,0.6529,2:1,0,0,0,0.29
+2026-12-05,FA,Rochdale,Newport County,1,1:0,Rochdale o. Remis,0.7162,2:2,0,0,1,0.15
+2026-12-05,FA,Rotherham,Bristol Rvs,2,0:1,Remis o. Bristol Rvs,0.6541,3:0,0,0,0,0.284
+2026-12-05,FA,Shrewsbury,Burton,X,1:1,Shrewsbury o. Remis,0.674,3:2,0,0,1,0.24
+2026-12-05,FA,Wigan,Barnsley,1,2:1,Wigan o. Remis,0.6911,2:1,1,1,1,0.209
+2026-12-05,FA,York,Carlisle,1,2:1,York o. Remis,0.7099,6:2,1,0,1,0.188
+2026-12-05,FR1,Lens,Le Havre,1,2:0,"Über 1,5 Tore",0.8294,0:1,0,0,0,0.643
+2026-12-05,FR1,Lille,Auxerre,1,2:0,"Über 1,5 Tore",0.7684,1:1,0,0,1,0.24
+2026-12-05,FR1,Monaco,Angers,1,2:0,"Über 1,5 Tore",0.8268,2:1,1,0,1,0.03
+2026-12-05,FR1,Paris FC,Le Mans,1,2:0,"Über 1,5 Tore",0.7927,0:0,0,0,0,0.227
+2026-12-05,FR1,Strasbourg,Lorient,1,1:0,"Unter 3,5 Tore",0.7335,0:2,0,0,1,0.35
+2026-12-05,FR2,Dunkerque,Red Star,X,1:1,"Über 1,5 Tore",0.7707,3:2,0,0,1,0.26
+2026-12-05,FR2,St Etienne,Nancy,1,1:0,St Etienne o. Remis,0.8081,0:0,0,0,1,0.163
+2026-12-05,GR2,Ellas Syros,Asteras Tripolis II,1,1:0,"Unter 3,5 Tore",0.7764,1:0,1,1,1,0.176
+2026-12-05,GR2,Panthrakikos,Anagennisi Karditsas,1,1:0,"Unter 3,5 Tore",0.8106,2:0,1,0,1,0.234
+2026-12-05,HR2,Dubrava Zagreb,Dinamo Zagreb U21,X,1:1,"Über 1,5 Tore",0.7304,2:0,0,0,1,0.289
+2026-12-05,HR2,Jadran LP,Karlovac 1919,1,1:0,Jadran LP o. Remis,0.7963,1:1,0,0,1,0.171
+2026-12-05,HR2,Opatija,Croatia Zmijavci,X,1:1,"Über 1,5 Tore",0.6547,3:3,1,0,1,0.128
+2026-12-05,HR2,Orijent 1919,Mladost Ždralovi,2,0:1,"Unter 3,5 Tore",0.7568,1:0,0,0,1,0.371
+2026-12-05,IT1,Frosinone,Inter,2,1:2,"Über 2,5 Tore",0.7304,4:4,0,0,1,0.224
+2026-12-05,IT1,Monza,Como,2,0:2,"Über 1,5 Tore",0.8213,2:0,0,0,1,0.596
+2026-12-05,IT1,Napoli,Lecce,1,2:0,"Über 1,5 Tore",0.8252,0:1,0,0,0,0.646
+2026-12-05,IT2,Cesena,Carrarese,1,1:0,"Unter 3,5 Tore",0.7528,0:2,0,0,1,0.334
+2026-12-05,IT2,Juve Stabia,Benevento,2,0:1,"Unter 3,5 Tore",0.73,2:1,0,0,1,0.368
+2026-12-05,IT2,Mantova,Ascoli,1,2:1,Mantova o. Remis,0.7661,2:2,0,0,1,0.159
+2026-12-05,IT2,Modena,Arezzo,1,2:0,"Über 1,5 Tore",0.7724,3:0,1,0,1,0.047
+2026-12-05,IT2,Padova,Vicenza,X,1:1,"Über 1,5 Tore",0.7248,1:1,1,1,1,0.114
+2026-12-05,NL1,AZ Alkmaar,PSV Eindhoven,2,1:2,"Über 2,5 Tore",0.6798,1:2,1,1,1,0.197
+2026-12-05,NL1,For Sittard,Zwolle,1,2:1,"Unter 3,5 Tore",0.6516,0:0,0,0,1,0.136
+2026-12-05,NL1,Sparta Rotterdam,Nijmegen,2,1:2,"Über 2,5 Tore",0.6884,0:3,1,0,1,0.201
+2026-12-05,NL1,Willem II,Feyenoord,2,0:2,"Über 1,5 Tore",0.8599,1:0,0,0,0,0.707
+2026-12-05,NO1,Aalesund,Bodo/Glimt,2,1:3,"Über 2,5 Tore",0.8099,1:4,1,0,1,0.028
+2026-12-05,NO1,Valerenga,Rosenborg,2,1:2,Remis o. Rosenborg,0.7655,3:3,0,0,1,0.182
+2026-12-05,PL1,Cracovia,Widzew Lodz,1,1:0,"Unter 3,5 Tore",0.6952,3:1,1,0,0,0.213
+2026-12-05,PL1,GKS Katowice,Legia,2,1:2,"Unter 3,5 Tore",0.6719,1:1,0,0,1,0.133
+2026-12-05,PL1,Motor Lublin,Lech Poznan,2,1:2,"Über 1,5 Tore",0.834,2:2,0,0,1,0.145
+2026-12-05,PL2,Lechia Gdansk,Chrobry Głogów,1,2:1,Lechia Gdansk o. Remis,0.7822,1:3,0,0,0,0.449
+2026-12-05,PL2,Pogoń Grod. Mazowiecki,Odra Opole,1,2:1,"Unter 3,5 Tore",0.6743,1:2,0,0,1,0.279
+2026-12-05,PL2,Unia Skierniewice,LKS Lodz,2,1:2,Remis o. LKS Lodz,0.6826,1:1,0,0,1,0.138
+2026-12-05,PT1,Nacional,Benfica,2,0:2,"Über 1,5 Tore",0.8479,0:4,1,0,1,0.018
+2026-12-05,PT1,Santa Clara,Porto,2,0:1,"Unter 3,5 Tore",0.7285,2:2,0,0,0,0.232
+2026-12-05,PT1,Sp Braga,Arouca,1,1:0,"Unter 3,5 Tore",0.7125,3:2,1,0,0,0.077
+2026-12-05,SA1,Al Riyadh,Al-Hazm,1,1:0,"Unter 3,5 Tore",0.6937,2:6,0,0,0,0.322
+2026-12-05,SA1,Al-Fayha,Al-Fateh,1,2:1,"Unter 3,5 Tore",0.6561,3:1,1,0,0,0.245
+2026-12-05,SC1,Aberdeen,Dundee United,1,2:1,"Über 1,5 Tore",0.8092,1:2,0,0,1,0.318
+2026-12-05,SC1,Celtic,St Johnstone,1,2:0,Sieg Celtic,0.7957,5:1,1,0,1,0.026
+2026-12-05,SC1,Dundee,Falkirk,2,1:2,"Unter 3,5 Tore",0.673,1:0,0,0,1,0.278
+2026-12-05,SC1,Motherwell,Kilmarnock,1,2:1,"Über 1,5 Tore",0.8069,0:1,0,0,0,0.446
+2026-12-05,SC1,St Mirren,Hearts,2,1:2,"Unter 3,5 Tore",0.6395,0:5,1,0,0,0.104
+2026-12-05,SC2,Morton,Inverness C,2,0:1,Remis o. Inverness C,0.7813,1:2,1,0,1,0.128
+2026-12-05,SC2,Partick,Dunfermline,1,1:0,"Unter 3,5 Tore",0.7251,1:1,0,0,1,0.145
+2026-12-05,SC2,Queens Park,Arbroath,X,1:1,"Über 1,5 Tore",0.6775,1:3,0,0,1,0.246
+2026-12-05,SC2,Stenhousemuir,Ayr,2,0:1,"Unter 3,5 Tore",0.7499,1:0,0,0,1,0.275
+2026-12-05,SC3,Airdrie Utd,Peterhead,1,2:1,"Über 2,5 Tore",0.5601,3:0,1,0,1,0.128
+2026-12-05,SC3,Alloa,Cove Rangers,1,2:1,"Unter 3,5 Tore",0.6956,1:3,0,0,0,0.297
+2026-12-05,SC3,Hamilton,East Kilbride,1,2:1,"Über 1,5 Tore",0.7961,1:1,0,0,1,0.148
+2026-12-05,SC3,Queen of Sth,Montrose,1,2:1,"Unter 3,5 Tore",0.6275,1:1,0,0,1,0.135
+2026-12-05,SC3,Ross County,East Fife,1,2:0,"Über 1,5 Tore",0.8377,2:0,1,1,1,0.017
+2026-12-05,SC4,Elgin,Annan Athletic,1,2:1,Elgin o. Remis,0.7757,1:0,1,0,1,0.133
+2026-12-05,SC4,Forfar,Clyde,2,1:2,"Unter 3,5 Tore",0.6095,1:4,1,0,0,0.131
+2026-12-05,SC4,Kelty Hearts,Spartans,2,1:2,"Unter 3,5 Tore",0.6599,2:1,0,0,1,0.281
+2026-12-05,SC4,Stirling,Edinburgh City,1,2:1,Stirling o. Remis,0.6783,1:2,0,0,0,0.318
+2026-12-05,TR1,Amed,Alanyaspor,1,2:0,"Über 1,5 Tore",0.7682,1:1,0,0,1,0.198
+2026-12-05,TR1,Buyuksehyr,Fenerbahce,2,1:2,"Über 1,5 Tore",0.8276,2:2,0,0,1,0.185
+2026-12-05,TR1,Konyaspor,Gaziantep,1,1:0,Konyaspor o. Remis,0.7546,2:0,1,0,1,0.159
+2026-12-05,TR2,Istanbulspor,Umraniyespor,2,0:1,"Unter 3,5 Tore",0.7162,1:0,0,0,1,0.327
+2026-12-05,TR2,Manisa F.K.,Bandırmaspor,1,1:0,"Unter 3,5 Tore",0.7151,0:0,0,0,1,0.134
