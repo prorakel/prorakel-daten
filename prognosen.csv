@@ -3440,7 +3440,6 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-10-10,ES1,Alaves,Ath Madrid,2,0:1,Remis o. Ath Madrid,0.7798,1:2,1,0,1,0.139
 2026-10-10,ES1,Barcelona,Getafe,1,2:0,Sieg Barcelona,0.8516,3:0,1,0,1,0.013
 2026-10-10,ES1,Real Madrid,Villarreal,1,2:0,Sieg Real Madrid,0.7066,1:0,1,0,1,0.05
-2026-10-10,ES1,Vallecano,Ath Bilbao,X,1:1,"Über 1,5 Tore",0.739,0:0,1,0,0,0.126
 2026-10-10,ES2,Celta B,Sociedad B,X,1:1,"Über 1,5 Tore",0.749,4:1,0,0,1,0.244
 2026-10-10,ES2,Ceuta,Sabadell,2,0:1,"Unter 3,5 Tore",0.7616,1:2,1,0,1,0.215
 2026-10-10,ES2,Eldense,Cordoba,1,2:1,"Unter 3,5 Tore",0.6583,2:1,1,1,1,0.209
@@ -3707,7 +3706,6 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-10-14,TR2,Antalyaspor,Kayserispor,2,0:1,"Unter 3,5 Tore",0.7245,0:4,1,0,0,0.219
 2026-10-14,TR2,Batman Petrolspor,Istanbulspor,1,1:0,"Unter 3,5 Tore",0.6594,4:2,1,0,0,0.115
 2026-10-14,TR2,Keçiörengücü,Iğdır FK,1,2:1,"Unter 3,5 Tore",0.6753,0:0,0,0,1,0.139
-2026-10-14,TR2,Umraniyespor,Boluspor,1,2:0,"Über 1,5 Tore",0.7563,0:1,0,0,0,0.571
 2026-10-15,ECL,Atalanta,Pafos,1,2:0,Atalanta o. Remis,0.8853,3:1,1,0,1,0.062
 2026-10-15,ECL,Brann,Lincoln Red Imps FC,1,2:0,"Über 1,5 Tore",0.8605,2:1,1,0,1,0.023
 2026-10-15,ECL,Brighton,Kauno Žalgiris,1,3:0,"Über 2,5 Tore",0.7946,4:0,1,0,1,0.004
@@ -6621,3 +6619,24 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-12-06,TR2,Bursaspor,Boluspor,1,2:0,Sieg Bursaspor,0.8664,4:1,1,0,1,0.01
 2026-12-06,TR2,Kayserispor,Bodrumspor,1,2:0,"Über 1,5 Tore",0.7943,2:4,0,0,1,0.561
 2026-12-06,TR2,Muğlaspor,Antalyaspor,2,0:1,"Unter 3,5 Tore",0.7344,1:1,0,0,1,0.131
+2026-12-07,DK1,Viborg,Sonderjyske,1,2:1,"Über 1,5 Tore",0.8354,2:0,1,0,1,0.056
+2026-12-07,ES1,Sevilla,Malaga,1,2:0,"Über 1,5 Tore",0.7687,6:1,1,0,1,0.058
+2026-12-07,ES2,Burgos,Cadiz,1,1:0,"Unter 3,5 Tore",0.7548,4:3,1,0,0,0.148
+2026-12-07,ES2,Cordoba,Las Palmas,1,2:1,"Über 1,5 Tore",0.8341,4:1,1,0,1,0.116
+2026-12-07,FA,Guiseley AFC,Notts County,2,0:2,Sieg Notts County,0.625,2:4,1,0,1,0.084
+2026-12-07,FR2,Rodez,Reims,2,1:2,"Unter 3,5 Tore",0.6233,0:1,1,0,1,0.233
+2026-12-07,GR1,Panetolikos,Atromitos,2,0:1,"Unter 3,5 Tore",0.7872,2:1,0,0,1,0.354
+2026-12-07,GR2,Nestos Chrisoupolis,Apollon Pontou,1,1:0,Nestos Chrisoupolis o. Remis,0.8288,3:0,1,0,1,0.107
+2026-12-07,GR2,Pyrgos 1968,Athens Kallithea,2,0:1,"Unter 3,5 Tore",0.7891,1:1,0,0,1,0.153
+2026-12-07,HR1,HNK Rijeka,NK Lokomotiva Zagreb,1,2:0,"Über 1,5 Tore",0.793,2:2,0,0,1,0.228
+2026-12-07,IT1,Fiorentina,Cagliari,1,1:0,"Unter 3,5 Tore",0.6882,3:1,1,0,0,0.108
+2026-12-07,IT1,Venezia,Sassuolo,1,1:0,"Unter 3,5 Tore",0.715,2:1,1,0,1,0.228
+2026-12-07,PL1,Wisla Plock,Slask Wroclaw,1,2:1,Wisla Plock o. Remis,0.757,1:0,1,0,1,0.153
+2026-12-07,PL2,Polonia Bytom,Termalica B-B.,1,2:1,"Unter 3,5 Tore",0.6387,0:0,0,0,1,0.136
+2026-12-07,PT1,Alverca,Moreirense,1,1:0,"Unter 3,5 Tore",0.7539,4:2,1,0,0,0.135
+2026-12-07,SA1,Abha,Al Kholood,2,0:1,"Unter 3,5 Tore",0.7044,1:1,0,0,1,0.142
+2026-12-07,SC1,Hibernian,Rangers,2,0:2,"Über 1,5 Tore",0.7944,1:2,1,0,1,0.085
+2026-12-07,TR1,Kasimpasa,Goztep,1,1:0,"Unter 3,5 Tore",0.6852,1:1,0,0,1,0.132
+2026-12-07,TR2,Esenler Erokspor,Pendikspor,1,2:0,"Unter 3,5 Tore",0.6511,1:0,1,0,1,0.099
+2026-12-07,TR2,Iğdır FK,Sivasspor,1,2:0,"Über 1,5 Tore",0.788,1:0,1,0,0,0.048
+2026-12-07,TR2,Karagumruk,Vanspor FK,1,1:0,"Unter 3,5 Tore",0.7301,3:1,1,0,0,0.143
