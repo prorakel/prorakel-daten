@@ -5,10 +5,10 @@ Jede Prognose der [Prorakel-Engine](https://prorakel.de/so-funktionierts?via=git
 danebenlagen. Täglich aktualisiert. Dieselben Zeilen stehen in der
 [Bilanz auf prorakel.de](https://prorakel.de/bilanz?via=github).
 
-**Stand 08.12.2026:** 6.641 ausgewertete Spiele aus 67 Wettbewerben,
-2026-06-11 bis 2026-12-07. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
-54,1 % der 6.641 Spiele (3.594), die Stärkste Ansage in
-75,6 % (5.018), das exakte Ergebnis in 11,0 % (731).
+**Stand 09.12.2026:** 6.664 ausgewertete Spiele aus 67 Wettbewerben,
+2026-06-11 bis 2026-12-08. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
+54,1 % der 6.664 Spiele (3.603), die Stärkste Ansage in
+75,6 % (5.036), das exakte Ergebnis in 11,0 % (734).
 
 ## Datei
 
@@ -36,18 +36,18 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Wettbewerb | Spiele | Tendenz getroffen |
 |---|---|---|
 | Conference League | 278 | 59,7 % |
-| Championship | 228 | 47,8 % |
+| Championship | 236 | 47,5 % |
 | League One | 204 | 45,1 % |
 | La Liga 2 | 183 | 52,5 % |
 | 1. Lig | 168 | 47,0 % |
+| Champions League | 161 | 63,4 % |
 | 3. Liga | 160 | 50,6 % |
 | Europa League | 158 | 55,7 % |
 | Nations League | 156 | 64,1 % |
+| Serie B | 155 | 43,2 % |
 | I Liga | 153 | 40,5 % |
-| Champions League | 152 | 64,5 % |
 | La Liga | 151 | 57,0 % |
 | Ekstraklasa | 151 | 47,0 % |
-| Serie B | 150 | 43,3 % |
 | Allsvenskan | 145 | 49,7 % |
 | Premier League | 140 | 47,1 % |
 | Serie A | 140 | 61,4 % |
@@ -62,7 +62,7 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Ligue 1 | 117 | 53,8 % |
 | First NL | 117 | 35,0 % |
 | Liga Portugal | 115 | 54,8 % |
-| 2. Liga | 112 | 58,0 % |
+| 2. Liga | 113 | 57,5 % |
 | Super League 2 | 112 | 53,6 % |
 | Eliteserien | 110 | 52,7 % |
 | Bundesliga | 108 | 54,6 % |
@@ -102,7 +102,7 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | FAI Cup | 15 | 66,7 % |
 | DFL-Supercup | 1 | 100,0 % |
 | Suomen Cup | 1 | 100,0 % |
-| **Gesamt** | **6.641** | **54,1 %** |
+| **Gesamt** | **6.664** | **54,1 %** |
 
 Kleine Stichproben schwanken stark — ein Wettbewerb mit wenigen Spielen sagt
 wenig über die Engine.
@@ -111,12 +111,12 @@ wenig über die Engine.
 
 Die Nutzung ist frei, Bedingung ist die Quellenangabe. So passt sie:
 
-> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 08.12.2026
+> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 09.12.2026
 
 Ein Satz zum Übernehmen — Stichprobe und Stand stehen schon drin:
 
 > Laut dem Prognose-Archiv von Prorakel traf die vor dem Anpfiff festgelegte
-> Tendenz in 54,1 % von 6.641 Spielen aus 67 Wettbewerben (Stand 08.12.2026).
+> Tendenz in 54,1 % von 6.664 Spielen aus 67 Wettbewerben (Stand 09.12.2026).
 
 Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 (rechte Spalte, aus `CITATION.cff`) die Angabe als APA und BibTeX.
@@ -125,8 +125,8 @@ Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 
 Every pre-match forecast of the Prorakel engine (Elo ratings for team strength,
 Poisson for goals), fixed before kick-off and evaluated after the final
-whistle — including the misses. 6.641 matches from 67 competitions,
-2026-06-11 to 2026-12-07, updated daily. Column names are German: `datum` date ·
+whistle — including the misses. 6.664 matches from 67 competitions,
+2026-06-11 to 2026-12-08, updated daily. Column names are German: `datum` date ·
 `wettbewerb` competition · `heim`/`gast` home/away · `tendenz` 1/X/2 call ·
 `ergebnis_prognose` most likely score · `staerkste_ansage` the statement with
 the highest probability, `staerkste_ansage_wahrscheinlichkeit` its pre-match
