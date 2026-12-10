@@ -6663,3 +6663,27 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-12-08,IT2,Carrarese,Pisa,X,1:1,"Über 1,5 Tore",0.7311,2:0,0,0,1,0.299
 2026-12-08,IT2,Sampdoria,Modena,2,0:1,"Unter 3,5 Tore",0.7429,1:0,0,0,1,0.37
 2026-12-08,IT2,Vicenza,Mantova,2,0:1,"Unter 3,5 Tore",0.6997,1:4,1,0,0,0.176
+2026-12-09,CL,Arsenal,Real Madrid,1,2:1,Arsenal o. Remis,0.6891,2:4,0,0,0,0.331
+2026-12-09,CL,Betis,Como,2,1:2,Remis o. Como,0.6401,0:0,0,0,1,0.136
+2026-12-09,CL,Dortmund,Inter,2,1:2,Remis o. Inter,0.655,2:1,0,0,0,0.291
+2026-12-09,CL,LASK,Fenerbahce,2,1:2,Remis o. Fenerbahce,0.6803,2:2,0,0,1,0.14
+2026-12-09,CL,Lens,Bodo/Glimt,2,1:2,Remis o. Bodo/Glimt,0.6708,4:0,0,0,0,0.313
+2026-12-09,CL,Liverpool,Porto,1,2:1,Liverpool o. Remis,0.8162,1:2,0,0,0,0.465
+2026-12-09,CL,PSV Eindhoven,Ath Madrid,2,1:2,Remis o. Ath Madrid,0.7326,1:1,0,0,1,0.155
+2026-12-09,CL,Slovan Bratislava,Shakhtar Donetsk,2,0:1,Remis o. Shakhtar Donetsk,0.7949,0:3,1,0,1,0.124
+2026-12-09,CL,Stuttgart,Lille,1,2:1,Stuttgart o. Remis,0.7207,0:1,0,0,0,0.367
+2026-12-09,EN2,Derby,Bristol City,X,1:1,"Über 1,5 Tore",0.6881,3:0,0,0,1,0.262
+2026-12-09,EN2,Lincoln,Stoke,2,0:1,"Unter 3,5 Tore",0.7582,2:0,0,0,1,0.367
+2026-12-09,EN2,Preston,Portsmouth,X,1:1,"Über 1,5 Tore",0.7039,0:1,0,0,0,0.257
+2026-12-09,EN2,Southampton,Burnley,1,2:1,"Über 1,5 Tore",0.8079,1:1,0,0,1,0.188
+2026-12-09,ES1,Vallecano,Ath Bilbao,X,1:1,"Unter 3,5 Tore",0.8205,0:5,0,0,0,0.248
+2026-12-09,ES2,Andorra,Mallorca,2,0:1,"Unter 3,5 Tore",0.7524,1:0,0,0,1,0.322
+2026-12-09,ES2,Castellon,Eibar,1,1:0,"Unter 3,5 Tore",0.6473,2:0,1,0,1,0.081
+2026-12-09,ES2,Granada,Tenerife,1,1:0,"Unter 3,5 Tore",0.7786,0:2,0,0,1,0.445
+2026-12-09,IT2,Arezzo,Cesena,2,0:1,"Unter 3,5 Tore",0.7664,2:1,0,0,1,0.331
+2026-12-09,IT2,Catanzaro,Virtus Entella,1,1:0,"Unter 3,5 Tore",0.7409,3:1,1,0,0,0.171
+2026-12-09,IT2,Empoli,Sudtirol,1,1:0,"Unter 3,5 Tore",0.7568,0:2,0,0,1,0.328
+2026-12-09,IT2,Palermo,Cremonese,1,1:0,Palermo o. Remis,0.7858,2:2,0,0,1,0.183
+2026-12-09,IT2,Verona,Avellino,1,1:0,Verona o. Remis,0.7966,1:0,1,1,1,0.115
+2026-12-09,PP,Gornik Zabrze,Avia Świdnik,1,2:0,Sieg Gornik Zabrze,0.774,1:1,0,0,0,0.303
+2026-12-09,PP,Siarka Tarnobrzeg,Stal Rzeszów,2,1:2,Remis o. Stal Rzeszów,0.7591,3:0,0,0,0,0.423
