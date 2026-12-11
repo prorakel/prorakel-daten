@@ -6687,3 +6687,43 @@ datum,wettbewerb,heim,gast,tendenz,ergebnis_prognose,staerkste_ansage,staerkste_
 2026-12-09,IT2,Verona,Avellino,1,1:0,Verona o. Remis,0.7966,1:0,1,1,1,0.115
 2026-12-09,PP,Gornik Zabrze,Avia Świdnik,1,2:0,Sieg Gornik Zabrze,0.774,1:1,0,0,0,0.303
 2026-12-09,PP,Siarka Tarnobrzeg,Stal Rzeszów,2,1:2,Remis o. Stal Rzeszów,0.7591,3:0,0,0,0,0.423
+2026-12-10,ECL,Aarhus,Twente,2,1:2,Remis o. Twente,0.6916,1:0,0,0,0,0.324
+2026-12-10,ECL,Brann,Sp Braga,2,1:2,"Unter 3,5 Tore",0.6292,1:0,0,0,1,0.443
+2026-12-10,ECL,Brighton,Monaco,1,1:0,Brighton o. Remis,0.8228,2:2,0,0,1,0.181
+2026-12-10,ECL,Egnatia Rrogozhinë,Kauno Žalgiris,1,1:0,Sieg Egnatia Rrogozhinë,0.5511,3:1,1,0,1,0.121
+2026-12-10,ECL,FC Copenhagen,Lugano,1,1:0,FC Copenhagen o. Remis,0.7626,1:1,0,0,1,0.155
+2026-12-10,ECL,FC Iberia 1999,FK Crvena Zvezda,2,0:2,Remis o. FK Crvena Zvezda,0.851,0:1,1,0,1,0.066
+2026-12-10,ECL,Freiburg,Panathinaikos,1,1:0,Freiburg o. Remis,0.7705,2:1,1,0,1,0.14
+2026-12-10,ECL,Getafe,Inter Club d'Escaldes,1,2:0,Getafe o. Inter Club d'Escaldes,0.8259,4:1,1,0,1,0.039
+2026-12-10,ECL,HNK Hajduk Split,Nordsjaelland,X,1:1,HNK Hajduk Split o. Remis,0.6592,0:4,0,0,0,0.289
+2026-12-10,ECL,Hearts,Borac Banja Luka,1,2:1,Hearts o. Remis,0.8353,1:0,1,0,1,0.107
+2026-12-10,ECL,Kairat Almaty,Universitatea Craiova,2,0:1,Remis o. Universitatea Craiova,0.7279,0:3,1,0,1,0.197
+2026-12-10,ECL,KuPS,CSKA Sofia,2,1:2,Remis o. CSKA Sofia,0.7111,0:1,1,0,1,0.196
+2026-12-10,ECL,Lincoln Red Imps FC,Midtjylland,2,0:2,Lincoln Red Imps FC o. Midtjylland,0.8174,0:4,1,0,1,0.043
+2026-12-10,ECL,Mjallby,Pafos,X,1:1,Mjallby o. Remis,0.6795,0:1,0,0,0,0.308
+2026-12-10,ECL,Riga,Atalanta,2,1:2,Remis o. Atalanta,0.8278,1:6,1,0,1,0.092
+2026-12-10,ECL,St Truiden,Ajax,2,1:2,Remis o. Ajax,0.7306,2:0,0,0,0,0.38
+2026-12-10,ECL,Thun,Gent,2,1:2,Remis o. Gent,0.6871,2:3,1,0,1,0.21
+2026-12-10,ECL,Trabzonspor,FK Jablonec,1,2:0,Trabzonspor o. Remis,0.8528,2:0,1,1,1,0.064
+2026-12-10,EL,AZ Alkmaar,Sturm Graz,1,2:1,AZ Alkmaar o. Remis,0.854,1:0,1,0,1,0.075
+2026-12-10,EL,Anderlecht,Hoffenheim,1,2:1,Anderlecht o. Remis,0.6797,1:4,0,0,0,0.32
+2026-12-10,EL,Ararat-Armenia,Nijmegen,2,1:2,Remis o. Nijmegen,0.8185,2:3,1,0,1,0.091
+2026-12-10,EL,Benfica,OFI Crete,1,3:0,"Über 2,5 Tore",0.7551,6:1,1,0,1,0.013
+2026-12-10,EL,Bournemouth,Plzen,1,2:0,Bournemouth o. Plzen,0.826,2:3,0,0,1,0.63
+2026-12-10,EL,Celje,Olympiakos,2,0:2,Sieg Olympiakos,0.606,1:1,0,0,0,0.198
+2026-12-10,EL,Hapoel Beer Sheva,Juventus,2,0:2,Hapoel Beer Sheva o. Juventus,0.832,1:5,1,0,1,0.041
+2026-12-10,EL,Jagiellonia,Crystal Palace,2,1:2,"Unter 3,5 Tore",0.6291,2:2,0,0,0,0.157
+2026-12-10,EL,Lech Poznan,Ferencvarosi TC,2,1:2,Remis o. Ferencvarosi TC,0.6611,2:1,0,0,0,0.293
+2026-12-10,EL,Leverkusen,Besiktas,1,2:1,Beide Teams treffen,0.6213,4:0,1,0,0,0.08
+2026-12-10,EL,Levski Sofia,Lillestrom,1,1:0,Levski Sofia o. Remis,0.7749,3:3,0,0,1,0.154
+2026-12-10,EL,Lyon,St. Gilloise,1,1:0,Lyon o. Remis,0.6455,2:2,0,0,1,0.131
+2026-12-10,EL,Marseille,Celta,1,1:0,Marseille o. Remis,0.7256,1:1,0,0,1,0.143
+2026-12-10,EL,Milan,Sunderland,1,1:0,Milan o. Remis,0.7941,3:0,1,0,1,0.128
+2026-12-10,EL,Omonia Nicosia,Celtic,2,1:2,Remis o. Celtic,0.7059,2:3,1,0,1,0.197
+2026-12-10,EL,Rennes,Dinamo Zagreb,1,2:1,Rennes o. Remis,0.7226,2:1,1,1,1,0.176
+2026-12-10,EL,Salzburg,Sparta Praha,1,2:1,Salzburg o. Remis,0.7412,1:0,1,0,1,0.16
+2026-12-10,EL,Sociedad,Torreense,1,2:0,"Unter 4,5 Tore",0.685,3:2,1,0,0,0.033
+2026-12-10,EN3,Leicester,Sheffield Weds,1,2:1,"Über 1,5 Tore",0.8222,2:0,1,0,1,0.098
+2026-12-10,SA1,Abha,Al Riyadh,X,1:1,"Über 1,5 Tore",0.7434,0:0,1,0,0,0.13
+2026-12-10,SA1,Al Diriyah,Al-Fayha,1,2:1,Al Diriyah o. Remis,0.7867,1:1,0,0,1,0.172
+2026-12-10,SA1,Al-Faisaly FC,Al Khaleej Saihat,1,2:1,"Unter 3,5 Tore",0.6665,3:1,1,0,0,0.26
