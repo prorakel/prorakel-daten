@@ -5,10 +5,10 @@ Jede Prognose der [Prorakel-Engine](https://prorakel.de/so-funktionierts?via=git
 danebenlagen. Täglich aktualisiert. Dieselben Zeilen stehen in der
 [Bilanz auf prorakel.de](https://prorakel.de/bilanz?via=github).
 
-**Stand 16.12.2026:** 7.006 ausgewertete Spiele aus 67 Wettbewerben,
-2026-06-11 bis 2026-12-15. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
-53,8 % der 7.006 Spiele (3.771), die Stärkste Ansage in
-75,6 % (5.295), das exakte Ergebnis in 10,9 % (761).
+**Stand 17.12.2026:** 7.024 ausgewertete Spiele aus 67 Wettbewerben,
+2026-06-11 bis 2026-12-16. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
+53,9 % der 7.024 Spiele (3.787), die Stärkste Ansage in
+75,6 % (5.309), das exakte Ergebnis in 10,9 % (764).
 
 ## Datei
 
@@ -46,15 +46,15 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Serie B | 170 | 43,5 % |
 | La Liga | 162 | 56,2 % |
 | I Liga | 162 | 40,1 % |
-| Ekstraklasa | 160 | 48,1 % |
+| Ekstraklasa | 161 | 48,4 % |
 | Nations League | 156 | 64,1 % |
 | Premier League | 150 | 47,3 % |
 | Serie A | 150 | 60,0 % |
 | Allsvenskan | 145 | 49,7 % |
 | Eredivisie | 142 | 50,7 % |
+| Saudi Pro League | 138 | 58,7 % |
 | 2. Bundesliga | 135 | 51,9 % |
 | Ligue 2 | 135 | 45,9 % |
-| Saudi Pro League | 135 | 57,8 % |
 | Süper Lig | 135 | 56,3 % |
 | Superettan | 132 | 48,5 % |
 | Jupiler Pro League | 126 | 59,5 % |
@@ -72,14 +72,14 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Superliga | 102 | 52,9 % |
 | 1. Division | 101 | 43,6 % |
 | Premiership | 100 | 52,0 % |
+| Super League | 97 | 61,9 % |
 | Bundesliga | 96 | 60,4 % |
-| Super League | 96 | 61,5 % |
 | League One | 85 | 62,4 % |
 | Championship | 84 | 58,3 % |
+| Copa del Rey | 83 | 67,5 % |
 | HNL | 83 | 51,8 % |
 | League Two | 79 | 50,6 % |
 | Challenge League | 76 | 57,9 % |
-| Copa del Rey | 76 | 65,8 % |
 | Veikkausliiga | 72 | 48,6 % |
 | Puchar Polski | 61 | 47,5 % |
 | First Division | 60 | 46,7 % |
@@ -92,17 +92,17 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Coupe de France | 44 | 61,4 % |
 | Griechischer Pokal | 44 | 68,2 % |
 | ÖFB Cup | 43 | 72,1 % |
+| Taça de Portugal | 40 | 57,5 % |
 | Hrvatski kup | 39 | 64,1 % |
-| Taça de Portugal | 38 | 55,3 % |
 | Scottish Cup | 34 | 67,6 % |
+| Coppa Italia | 33 | 63,6 % |
 | Svenska Cupen | 33 | 69,7 % |
-| Coppa Italia | 32 | 65,6 % |
 | Belgischer Pokal | 30 | 73,3 % |
-| KNVB Beker | 25 | 56,0 % |
+| KNVB Beker | 28 | 60,7 % |
 | FAI Cup | 15 | 66,7 % |
 | DFL-Supercup | 1 | 100,0 % |
 | Suomen Cup | 1 | 100,0 % |
-| **Gesamt** | **7.006** | **53,8 %** |
+| **Gesamt** | **7.024** | **53,9 %** |
 
 Kleine Stichproben schwanken stark — ein Wettbewerb mit wenigen Spielen sagt
 wenig über die Engine.
@@ -111,12 +111,12 @@ wenig über die Engine.
 
 Die Nutzung ist frei, Bedingung ist die Quellenangabe. So passt sie:
 
-> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 16.12.2026
+> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 17.12.2026
 
 Ein Satz zum Übernehmen — Stichprobe und Stand stehen schon drin:
 
 > Laut dem Prognose-Archiv von Prorakel traf die vor dem Anpfiff festgelegte
-> Tendenz in 53,8 % von 7.006 Spielen aus 67 Wettbewerben (Stand 16.12.2026).
+> Tendenz in 53,9 % von 7.024 Spielen aus 67 Wettbewerben (Stand 17.12.2026).
 
 Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 (rechte Spalte, aus `CITATION.cff`) die Angabe als APA und BibTeX.
@@ -125,8 +125,8 @@ Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 
 Every pre-match forecast of the Prorakel engine (Elo ratings for team strength,
 Poisson for goals), fixed before kick-off and evaluated after the final
-whistle — including the misses. 7.006 matches from 67 competitions,
-2026-06-11 to 2026-12-15, updated daily. Column names are German: `datum` date ·
+whistle — including the misses. 7.024 matches from 67 competitions,
+2026-06-11 to 2026-12-16, updated daily. Column names are German: `datum` date ·
 `wettbewerb` competition · `heim`/`gast` home/away · `tendenz` 1/X/2 call ·
 `ergebnis_prognose` most likely score · `staerkste_ansage` the statement with
 the highest probability, `staerkste_ansage_wahrscheinlichkeit` its pre-match
