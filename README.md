@@ -5,7 +5,7 @@ Jede Prognose der [Prorakel-Engine](https://prorakel.de/so-funktionierts?via=git
 danebenlagen. Täglich aktualisiert. Dieselben Zeilen stehen in der
 [Bilanz auf prorakel.de](https://prorakel.de/bilanz?via=github).
 
-**Stand 25.12.2026:** 7.315 ausgewertete Spiele aus 67 Wettbewerben,
+**Stand 26.12.2026:** 7.315 ausgewertete Spiele aus 67 Wettbewerben,
 2026-06-11 bis 2026-12-24. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
 54,1 % der 7.315 Spiele (3.958), die Stärkste Ansage in
 75,5 % (5.526), das exakte Ergebnis in 10,9 % (795).
@@ -111,12 +111,12 @@ wenig über die Engine.
 
 Die Nutzung ist frei, Bedingung ist die Quellenangabe. So passt sie:
 
-> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 25.12.2026
+> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 26.12.2026
 
 Ein Satz zum Übernehmen — Stichprobe und Stand stehen schon drin:
 
 > Laut dem Prognose-Archiv von Prorakel traf die vor dem Anpfiff festgelegte
-> Tendenz in 54,1 % von 7.315 Spielen aus 67 Wettbewerben (Stand 25.12.2026).
+> Tendenz in 54,1 % von 7.315 Spielen aus 67 Wettbewerben (Stand 26.12.2026).
 
 Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 (rechte Spalte, aus `CITATION.cff`) die Angabe als APA und BibTeX.
