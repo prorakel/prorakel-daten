@@ -5,10 +5,10 @@ Jede Prognose der [Prorakel-Engine](https://prorakel.de/so-funktionierts?via=git
 danebenlagen. Täglich aktualisiert. Dieselben Zeilen stehen in der
 [Bilanz auf prorakel.de](https://prorakel.de/bilanz?via=github).
 
-**Stand 31.12.2026:** 7.430 ausgewertete Spiele aus 67 Wettbewerben,
-2026-06-11 bis 2026-12-30. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
-54,0 % der 7.430 Spiele (4.015), die Stärkste Ansage in
-75,6 % (5.616), das exakte Ergebnis in 10,8 % (806).
+**Stand 02.01.2027:** 7.459 ausgewertete Spiele aus 67 Wettbewerben,
+2026-06-11 bis 2027-01-01. Die Tendenz (Heimsieg, Unentschieden, Auswärtssieg) traf in
+54,0 % der 7.459 Spiele (4.031), die Stärkste Ansage in
+75,6 % (5.638), das exakte Ergebnis in 10,9 % (810).
 
 ## Datei
 
@@ -36,13 +36,13 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Wettbewerb | Spiele | Tendenz getroffen |
 |---|---|---|
 | Conference League | 314 | 60,2 % |
-| Championship | 288 | 44,8 % |
-| League One | 256 | 45,7 % |
+| Championship | 300 | 45,7 % |
+| League One | 265 | 45,7 % |
 | La Liga 2 | 208 | 51,9 % |
 | Serie B | 190 | 42,1 % |
 | 1. Lig | 189 | 49,2 % |
+| Premier League | 181 | 50,3 % |
 | 3. Liga | 180 | 52,2 % |
-| Premier League | 180 | 50,0 % |
 | Europa League | 176 | 55,7 % |
 | La Liga | 172 | 58,1 % |
 | Champions League | 170 | 60,6 % |
@@ -51,10 +51,10 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Serie A | 160 | 58,8 % |
 | Nations League | 156 | 64,1 % |
 | Eredivisie | 151 | 51,0 % |
+| Saudi Pro League | 150 | 59,3 % |
 | Allsvenskan | 145 | 49,7 % |
 | Jupiler Pro League | 144 | 56,9 % |
 | 2. Bundesliga | 144 | 52,1 % |
-| Saudi Pro League | 144 | 59,7 % |
 | Süper Lig | 144 | 54,9 % |
 | Liga Portugal | 140 | 55,7 % |
 | Ligue 2 | 135 | 45,9 % |
@@ -92,7 +92,7 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | Premier Division | 52 | 53,8 % |
 | Griechischer Pokal | 48 | 66,7 % |
 | ÖFB Cup | 43 | 72,1 % |
-| Taça de Portugal | 42 | 59,5 % |
+| Taça de Portugal | 43 | 58,1 % |
 | Hrvatski kup | 39 | 64,1 % |
 | Scottish Cup | 34 | 67,6 % |
 | Coppa Italia | 33 | 63,6 % |
@@ -102,7 +102,7 @@ die Tore — ausführlich unter [So rechnet das Orakel](https://prorakel.de/so-f
 | FAI Cup | 15 | 66,7 % |
 | DFL-Supercup | 1 | 100,0 % |
 | Suomen Cup | 1 | 100,0 % |
-| **Gesamt** | **7.430** | **54,0 %** |
+| **Gesamt** | **7.459** | **54,0 %** |
 
 Kleine Stichproben schwanken stark — ein Wettbewerb mit wenigen Spielen sagt
 wenig über die Engine.
@@ -111,12 +111,12 @@ wenig über die Engine.
 
 Die Nutzung ist frei, Bedingung ist die Quellenangabe. So passt sie:
 
-> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 31.12.2026
+> Quelle: Prorakel, [prorakel.de](https://prorakel.de/bilanz?via=zitat) · Prognose-Archiv, Stand 02.01.2027
 
 Ein Satz zum Übernehmen — Stichprobe und Stand stehen schon drin:
 
 > Laut dem Prognose-Archiv von Prorakel traf die vor dem Anpfiff festgelegte
-> Tendenz in 54,0 % von 7.430 Spielen aus 67 Wettbewerben (Stand 31.12.2026).
+> Tendenz in 54,0 % von 7.459 Spielen aus 67 Wettbewerben (Stand 02.01.2027).
 
 Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 (rechte Spalte, aus `CITATION.cff`) die Angabe als APA und BibTeX.
@@ -125,8 +125,8 @@ Für wissenschaftliche Arbeiten liefert GitHub über „Cite this repository“
 
 Every pre-match forecast of the Prorakel engine (Elo ratings for team strength,
 Poisson for goals), fixed before kick-off and evaluated after the final
-whistle — including the misses. 7.430 matches from 67 competitions,
-2026-06-11 to 2026-12-30, updated daily. Column names are German: `datum` date ·
+whistle — including the misses. 7.459 matches from 67 competitions,
+2026-06-11 to 2027-01-01, updated daily. Column names are German: `datum` date ·
 `wettbewerb` competition · `heim`/`gast` home/away · `tendenz` 1/X/2 call ·
 `ergebnis_prognose` most likely score · `staerkste_ansage` the statement with
 the highest probability, `staerkste_ansage_wahrscheinlichkeit` its pre-match
